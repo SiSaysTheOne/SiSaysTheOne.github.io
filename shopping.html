@@ -12,6 +12,7 @@ permalink: /shopping/
     <li>
         <label><input type="checkbox" data-key="{{ group.section | slugify }}/{{ name | slugify }}"> {{ name }}</label>
         {% if item.note %}<br><small>{{ item.note }}</small>{% endif %}
+        {% if item.link %}<a href="{{item.link}}">online shopping link</a>{% endif %}
     </li>
 {% endfor %}
 </ul>
