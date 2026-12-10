@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Reflections"
+title: "Academic Reflections"
 permalink: /reflections/
 author_profile: true
 ---
