@@ -3,22 +3,25 @@ layout: default
 title: Shopping list
 permalink: /shopping/
 ---
-<div id="shopping">
-{% for group in site.data.shopping %}
-<h3>{{ group.section }}</h3>
-<ul>
-{% for item in group.items %}
-    {% assign name = item.name | default: item %}
-    <li>
-        <label><input type="checkbox" data-key="{{ group.section | slugify }}/{{ name | slugify }}"> {{ name }}</label>
-        {% if item.note %}<br><small>{{ item.note }}</small>{% endif %}
-        {% if item.link %}<a href="{{item.link}}">online shopping link</a>{% endif %}
-    </li>
-{% endfor %}
-</ul>
-{% endfor %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/shopping-list.css"/>
+
 <button id="reset">Uncheck all</button>
+
+{% for group in site.data.shopping %}
+<div id="shopping" class="shopping-list">
+    <h1>{{ group.section }}</h1>
+    <ul>
+        {% for item in group.items %}
+        {% assign name = item.name | default: item %}
+        <li>
+            <label><input type="checkbox" data-key="{{ group.section | slugify }}/{{ name | slugify }}"> {{ name }}</label>
+            {% if item.note %}<br><small>{{ item.note }}</small>{% endif %}
+            {% if item.link %}<a href="{{item.link}}">online shopping link</a>{% endif %}
+        </li>
+        {% endfor %}
+    </ul>
 </div>
+{% endfor %}
 
 <style>
 #shopping ul { list-style: none; padding: 0; }
@@ -41,3 +44,4 @@ boxes.forEach(b => {
 document.getElementById('reset').onclick = () => { state = {}; save(); boxes.forEach(b => b.checked = false); };
 })();
 </script>
+
