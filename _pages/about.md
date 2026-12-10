@@ -11,8 +11,8 @@ redirect_from:
 
 <img src="{{ base_path }}/images/sw.svg" />
 
-## Career Objective
-My aim is to establish a career in cybersecurity. Throughout the next decades, I want to be continually challenged, learning more about cybersecurity from low-level hardware to high-level software services. I want to work among people who share a mutual respect for those around them, and who intend to make tangible, positive impacts on the communities of the world.
+## Guiding philosophy
+I chase challenge, change and growth. My professional interests are in information science and security, electrical engineering, and every flavor of communication. I'll burn through the world's problems; I'll to devour the debts of men; I'll stop caring for everyone I can when I grow pruny and croak-over. No cowardice!
 
 {% include pdf_object.html filename="resume.pdf" %}
 

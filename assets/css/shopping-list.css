@@ -1,0 +1,54 @@
+/* 1. Push the list in from the left and remove the bullets */
+
+div.shopping-list {
+    padding: 0 0 4rem 0
+}
+
+.shopping-list ul {
+  list-style: none;
+  margin: 0;
+  padding-inline-start: 2rem;   /* the "little to the right" */
+}
+
+/* 2. Lay out each row */
+.shopping-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding-block: 0.25rem;
+  
+  border: 1px solid currentColor;
+  border-radius: 0px;
+  padding: 0.1em 0.4em;
+}
+
+/* 3. Put boxes around small and a */
+.shopping-list small,
+.shopping-list a {
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 0.1em 0.4em;
+}
+
+/* 4. Hide the checkbox but keep it focusable and clickable through the label */
+.shopping-list input[type="checkbox"] {
+  appearance: none;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+}
+.shopping-list label { cursor: pointer; }
+
+/* 5. Strike through the row when it's checked */
+.shopping-list li:has(input:checked) :is(label, small, a) {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* 6. Add back a focus indicator, since the checkbox's own is now hidden */
+.shopping-list label:has(input:focus-visible) {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
