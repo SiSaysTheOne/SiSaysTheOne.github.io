@@ -4,7 +4,7 @@ author_profile: true
 title: "Embedded Systems Teaching Assistant at Iowa State University"
 excerpt: "Charge me, doc!<br/><img style='height: 300px; width: auto' src='/images/robo.png'>"
 collection: career
-date: "August 2024 — May 2025"
+# date: "August 2024 — May 2025"
 ---
 
 ## Responsibilities

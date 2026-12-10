@@ -4,7 +4,7 @@ author_profile: true
 title: "Data Security Intern at Principal Financial Group"
 excerpt: "I assisted the data protection team in their mission to secure sensitive information. Also, big fuck-off puzzle!<br/><img style='height: 300px; width: auto' src='/images/puzzle.png'>"
 collection: career
-date: "Summer of 2025"
+# date: "Summer of 2025"
 ---
 
 ## Responsibilities

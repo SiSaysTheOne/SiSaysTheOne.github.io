@@ -4,7 +4,7 @@ author_profile: true
 title: "Calculus 2 Tutor at Iowa State Student Services (now defunct, I think)"
 excerpt: "Cal too Coool for Us"
 collection: career
-date: "February 2023 — December 2023"
+# date: "February 2023 — December 2023"
 ---
 
 ## Responsibilities
