@@ -26,9 +26,35 @@ Don't like any of the ingredients here? Fuck em. Use your own, I'm not your Mom,
 
 ## Ingredients
 - Magic Shell
+- blueberries
+- vanilla yogurt
+- ice cream put in freezer for a few days
+- Oreos / chocolate cookies
+- butter
+- semi-sweet chocolate chips
+- corn syrup
+- vanilla extract
+- heavy whipping cream
+- lemon juice
 
 ## Method
+
+Create the ice cream layer
 - 
+
+create the crumble layer
+- 
+
+create the fruit layer
+- 
+
+create the fudge layer
+- 
+
+create the sour layer
+- 
+
+Repeat!
 
 # Adam's Spicy Hot Chili (Adjusted)
 
@@ -49,9 +75,16 @@ My adaptation is much less artful; it concerns the body of the cookie, not its a
 
 The Lemon blondie to cheesecake ration si up to you. I don't mind a blondie:cheesecake ratio of 50:50, but 75:25 is closer to an ideal consistency if you dno't want to add so much graham cracker and almond bark to firm up the consistency.
 
+There are two parts:
+- The base
+- The body
+
 ## Sources of inspriation
 - https://www.reddit.com/r/AskBaking/comments/1um2j8n/help_me_make_this_cookie_it_came_to_me_in_a_dream/
 - https://archive.org/details/divinehuman0000berd/page/n7/mode/2up
+
+- https://sugarspunrun.com/best-cheesecake-recipe/
+- https://lifestyleofafoodie.com/lemon-blondies-lemon-brownies/
 
 ## Ingredients: Additives
 - Almond bark or White chocolate (I'm partial to almond bark; easy to store (it's just a fucking rectangle), cheap to buy. Baking with this many ingredients, you don't really need to worry about the quality of the smaller components.)
@@ -59,21 +92,89 @@ The Lemon blondie to cheesecake ration si up to you. I don't mind a blondie:chee
 
 ## Ingredients: Cheesecake
 
+| Ingredient / Substitute | Amount (volume / weight) |
+|---|---|
+| graham cracker crumbs / Oreo crust | 1 ½ cups / 170 g |
+| sugar | 2 Tbsp / 25 g* |
+| brown sugar / white sugar | 1 Tbsp / 13 g* |
+| butter, melted | 7 Tbsp / 99 g* |
+| brick cream cheese, room temp | 4 bricks (32 oz) / 910 g |
+| sugar | 1 cup / 200 g |
+| sour cream | ⅔ cup / 160 g |
+| vanilla extract | 1 ½ tsp / 6 g* |
+| salt | ⅛ tsp / 0.75 g* |
+| large eggs, room temp | 4 / 200 g* (without shells) |
+
 ## Ingredients: Lemon Blondie
 
-## Method: Cheesecake
+| Ingredient / Substitute | Amount (volume / weight) |
+|---|---|
+| butter, melted and cooled / salted or unsalted | ½ cup / 113 g* |
+| granulated sugar | ½ cup / 100 g* |
+| powdered sugar | ¼ cup / 30 g* |
+| eggs, room temp | 2 / 100 g* (without shells) |
+| lemon zest | 2 Tbsp / 12 g* |
+| fresh lemon juice | 1 Tbsp / 15 g* |
+| vanilla extract | 2 tsp / 8 g* |
+| lemon extract | 1 tsp / 4 g* |
+| all-purpose flour, sifted / 1:1 gluten-free flour | 1 cup / 120 g* |
+| salt | ¼ tsp / 1.5 g* |
 
-Prepare the cheesecake and the lemon blondie in parallel. It'll speed you up a bit. 
+## Ingredients: The Glaze Base
+
+| Ingredient / Substitute | Amount (volume / weight) |
+|---|---|
+| almond bark / white chocolate chip | 2 cup |
+| powdered sugar, cornstarch-free preferred | 1 cup / 120 g* |
+| fresh lemon juice | 2 Tbsp / 30 g* |
+| lemon zest (optional) | 1 Tbsp / 6 g* |
+
+## Ratios
+
+These are the conversion factors behind every weight I marked * earlier.
+
+| Ingredient | Conversion used | Applied to |
+|---|---|---|
+| granulated sugar | 1 cup = 200 g (1 Tbsp ≈ 12.5 g) | 2 Tbsp → 25 g; ½ cup → 100 g |
+| brown sugar (packed) | 1 Tbsp ≈ 13 g | 1 Tbsp → 13 g |
+| powdered sugar | 1 cup = 120 g | ¼ cup → 30 g; 1 cup → 120 g |
+| butter | 1 cup = 227 g (1 Tbsp ≈ 14.2 g) | 7 Tbsp → 99 g; ½ cup → 113 g |
+| all-purpose flour, sifted | 1 cup ≈ 120 g | 1 cup → 120 g |
+| large egg (without shell) | 1 egg ≈ 50 g | 4 → 200 g; 2 → 100 g |
+| vanilla extract | 1 tsp ≈ 4 g | 1 ½ tsp → 6 g; 2 tsp → 8 g |
+| lemon extract | 1 tsp ≈ 4 g | 1 tsp → 4 g |
+| lemon juice | 1 Tbsp = 15 g (about the same as water) | 1 Tbsp → 15 g; 2 Tbsp → 30 g |
+| lemon zest | 1 Tbsp ≈ 6 g | 2 Tbsp → 12 g; 1 Tbsp → 6 g |
+| table salt | 1 tsp ≈ 6 g | ⅛ tsp → 0.75 g; ¼ tsp → 1.5 g |
+
+## Method
+
+Start the cheesecake first. and the lemon blondie in parallel. It'll speed you up a bit. 
 
 Cheesecake
--  
+- Bring the oven to 325F.
+- In a bowl, mix ingredients evenly until you're not getting anywhere no more.
+- Put the mix into a shallow pan, then leave it in the oven for 50 minutes.
+- Refridgerate the cheesecake until firm.
+- Dice the cheesecake.
+- Freeze the diced cheesecake.
+
+The Base
+- Break the almond bark into small pieces
+- Melt down the almond bark in a pot on the stovetop
+- As the almond bark cools, mix in theother ingredients
+- Lay the base along the bottom of your pan evenly. Let cool until it solidifies.
 
 Lemon Blondie
-- 
+- Bring the oven to 350F.
+- Zest and juice yo lemons.
+- Nuke the shit out of your butter.
+- In a bowl, mix ingredients evenly until you're not getting anywhere no more. 
+- Mix in the diced cheesecake and mix until you're not gettin nowhere no more. The cheesecake should be lukecold; if you crushed it in your palm, it shouldn't run, it should just deform.
+- Spread the mix evenly ontop of the base.
+- Put the pan into the oven for 15 minutes.
 
-After both preparations, make sure the mon blondie's big soft/warm enough to mix in the cheesecake. The cheesecake should be lukecold; if you crushed it in your palm, it shouldn't run, it should just deform.
-
-Cut the cheesecake into small squares. Fold them into the lemon blondie. This should make the entire mix pretty damn soft. So we gotta 
+Finally, cut these into any shape you want. 
 
 # 1. This drank was revealed to me in a dream.
 
